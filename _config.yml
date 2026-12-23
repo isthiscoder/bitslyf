@@ -9,6 +9,9 @@ email: "isidd.dev@gmail.com"
 url: "https://bitslyf.com"
 baseurl: ""
 
+# Year shown in the footer on every page (© 2027 Bitslyf)
+copyright_year: 2027
+
 social:
   linkedin:  "https://www.linkedin.com/company/bitslyf"
   twitter:   "https://x.com/bitslyf"
